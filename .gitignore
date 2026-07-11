@@ -1,0 +1,49 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# 模型权重与缓存（体积大，需用户自行下载）
+sam3.pt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+.weights_cache/
+
+# 用户本地配置（保留 example）
+config.yaml
+.env
+.env.*
+
+# Streamlit 用户凭证（保留 config.toml）
+.streamlit/credentials.toml
+
+# 数据与导出（保留目录占位 .gitkeep / README）
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/**/README.md
+
+# 压缩包 / 临时
+*.zip
+*.7z
+*.tar
+*.gz
+debug-*.log
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

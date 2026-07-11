@@ -1,0 +1,31 @@
+# 通用配置示例（WebUI 可不依赖本文件）
+
+model:
+  path: sam3.pt
+  conf: 0.30
+  iou: 0.70
+  half: true
+  device: 0
+
+dataset:
+  # 推荐：把图片或视频都放进同一个 input 目录
+  images_dir: ./data/input
+  videos_dir: ./data/input
+  frames_dir: ./data/frames
+  extract_fps: 10
+  output_dir: ./data/yolo_dataset
+  labelme_dir: ./data/labelme_dataset
+  train_ratio: 0.8
+  val_ratio: 0.2
+  copy_images: true
+  # 导出时是否跳过无检出框的图片
+  skip_empty: false
+
+# 多类别：name → YOLO；prompt → SAM3 自然语言
+classes:
+  - name: person
+    prompt: "a person"
+  - name: bus
+    prompt: "a bus"
+  - name: car
+    prompt: "a car"
